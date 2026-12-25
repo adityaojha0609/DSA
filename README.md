@@ -66,6 +66,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/Aditya591-wq/DSA/tree/main/0048-rotate-image/) | Medium |
+| [0050-powx-n](https://github.com/adityaojha0609/DSA/tree/master/0050-powx-n) |
 | [0189-rotate-array](https://github.com/Aditya591-wq/DSA/tree/main/0189-rotate-array/) | Medium |
 | [0268-missing-number](https://github.com/Aditya591-wq/DSA/tree/main/0268-missing-number/) | Easy |
 | [1903-largest-odd-number-in-string](https://github.com/adityaojha0609/DSA/tree/master/1903-largest-odd-number-in-string) |
@@ -169,6 +170,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Recursion
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/adityaojha0609/DSA/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/adityaojha0609/DSA/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/adityaojha0609/DSA/tree/master/0234-palindrome-linked-list) |
 ## Stack
