@@ -30,6 +30,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0560-subarray-sum-equals-k](https://github.com/Aditya591-wq/DSA/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0704-binary-search](https://github.com/Aditya591-wq/DSA/tree/main/0704-binary-search/) | Easy |
 | [0875-koko-eating-bananas](https://github.com/Aditya591-wq/DSA/tree/main/0875-koko-eating-bananas/) | Medium |
+| [0997-find-the-town-judge](https://github.com/adityaojha0609/DSA/tree/master/0997-find-the-town-judge) |
 | [1004-max-consecutive-ones-iii](https://github.com/adityaojha0609/DSA/tree/master/1004-max-consecutive-ones-iii) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Aditya591-wq/DSA/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Aditya591-wq/DSA/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
@@ -47,6 +48,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0242-valid-anagram](https://github.com/adityaojha0609/DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Aditya591-wq/DSA/tree/main/0268-missing-number/) | Easy |
 | [0560-subarray-sum-equals-k](https://github.com/Aditya591-wq/DSA/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [0997-find-the-town-judge](https://github.com/adityaojha0609/DSA/tree/master/0997-find-the-town-judge) |
 ## Two Pointers
 |  |
 | ------- |
@@ -189,4 +191,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/adityaojha0609/DSA/tree/master/0148-sort-list) |
+## Graph Theory
+|  |
+| ------- |
+| [0997-find-the-town-judge](https://github.com/adityaojha0609/DSA/tree/master/0997-find-the-town-judge) |
 <!---LeetCode Topics End-->
