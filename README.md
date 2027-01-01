@@ -73,6 +73,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0050-powx-n](https://github.com/adityaojha0609/DSA/tree/master/0050-powx-n) |
 | [0189-rotate-array](https://github.com/Aditya591-wq/DSA/tree/main/0189-rotate-array/) | Medium |
 | [0268-missing-number](https://github.com/Aditya591-wq/DSA/tree/main/0268-missing-number/) | Easy |
+| [0738-monotone-increasing-digits](https://github.com/adityaojha0609/DSA/tree/master/0738-monotone-increasing-digits) |
 | [1903-largest-odd-number-in-string](https://github.com/adityaojha0609/DSA/tree/master/1903-largest-odd-number-in-string) |
 ## Binary Search
 |  |
@@ -144,6 +145,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Greedy
 |  |
 | ------- |
+| [0738-monotone-increasing-digits](https://github.com/adityaojha0609/DSA/tree/master/0738-monotone-increasing-digits) |
 | [1903-largest-odd-number-in-string](https://github.com/adityaojha0609/DSA/tree/master/1903-largest-odd-number-in-string) |
 ## String Matching
 |  |
